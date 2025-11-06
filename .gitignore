@@ -1,3 +1,5 @@
 .idea/
-Resources/
+Resources/data/
+Resources/images/
+Resources/VideoExplicativ/
 venv/
